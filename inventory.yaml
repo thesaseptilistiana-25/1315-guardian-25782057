@@ -1,0 +1,32 @@
+all:
+  children:
+    cisco_devices:
+      hosts:
+        R1-057:
+          ansible_host: 10.0.137.187
+        Switch-057:
+          ansible_host: 10.0.137.75
+        S1-057:
+          ansible_host: 10.0.137.171
+        S2-057:
+          ansible_host: 10.0.137.122
+        S3-057:
+          ansible_host: 10.0.137.219
+        S4-057:
+          ansible_host: 10.0.137.26
+        S5-057:
+          ansible_host: 10.0.137.74
+  vars:
+    ansible_network_os: cisco.ios.ios
+    ansible_connection: network_cli
+    ansible_user: listiana
+    ansible_password: cisco123
+    ansible_become: yes
+    ansible_become_method: enable
+    ansible_become_pass: cisco123
+    ansible_ssh_common_args: >-
+      -o KexAlgorithms=+diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1,diffie-hellman-group1-sha1
+      -o HostKeyAlgorithms=+ssh-rsa
+      -o PubkeyAcceptedKeyTypes=+ssh-rsa
+      -o Ciphers=+aes128-cbc,3des-cbc,aes192-cbc,aes256-cbc
+      -o StrictHostKeyChecking=no
