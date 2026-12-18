@@ -126,14 +126,16 @@
         state: merged
 
       notify: Save Running Config
-
+  
 
   handlers:
 
-    - name: Save Running Config
+      - name: Save Running Config
 
-      cisco.ios.ios_command:
+        cisco.ios.ios_command:
 
-        commands:
+           commands:
+    
+            - "write memory"
 
-          - "write memory"
+        changed_when: true
