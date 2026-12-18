@@ -1,0 +1,32 @@
+npm_xyz: "057"
+
+syslog_server: "10.0.137.27"
+
+
+guardian:
+
+  poll_interval: 15
+
+  max_heal_attempts: 3
+
+
+router_policy:
+
+  loopback:
+
+    name: "Loopback57"
+
+    ip: "10.57.57.1"
+
+    mask: "255.255.255.255"
+
+    description: "PROTECTED_BY_GUARDIAN_057"
+
+
+switch_policy:
+
+  critical_vlan:
+
+    id: 557
+
+    name: "GUARDIAN_057"
